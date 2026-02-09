@@ -1,114 +1,107 @@
 const DefaultResumeData = {
-  name: "ZAID ADIL",
+  name: "AMAN KUMAR",
   position: "Full Stack Developer",
-  contactInformation: "+91 123456789",
-  email: "hothead01th@gmail.com",
-  address: "Kashmir, India",
+  contactInformation: "+91 9876543210",
+  email: "amankumar@example.com",
+  address: "Delhi, India",
   profilePicture: "",
   socialMedia: [
     {
       socialMedia: "Github",
-      link: "github.com//HOTHEAD01TH",
+      link: "github.com/amankumar",
     },
     {
       socialMedia: "LinkedIn",
-      link: "linkedin.com/in/hothead01th",
+      link: "linkedin.com/in/amankumar",
     },
     {
       socialMedia: "Website",
-      link: "hothead.vercel.app",
+      link: "amankumar.dev",
     },
   ],
-  summary: "A Full Stack Developer with 3 years of experience in web development, specializing in building dynamic and responsive web applications. Passionate about Web3 and DevOps, with a keen interest in decentralized technologies and automation in the development process. Skilled in both front-end and back-end development, with a focus on delivering efficient and scalable solutions.",
+  summary: "A passionate Full Stack Developer with experience in building modern web applications using React, Next.js, and Node.js. Dedicated to creating efficient, scalable, and user-friendly solutions with a strong focus on clean code and best practices.",
   education: [
     {
-      "school": "Kashmir University",
-      "degree": "Bachelors in Computer Application",
-      "startYear": "2022-10-01",
-      "endYear": "2025-07-01"
+      "school": "University of Delhi",
+      "degree": "Bachelors in Computer Science",
+      "startYear": "2020-08-01",
+      "endYear": "2024-05-01"
     },
   ],
   workExperience: [
     {
-      "company": "Techflare",
+      "company": "Tech Innovations Ltd",
       "position": "Full Stack Developer",
-      "description": "Worked as a full stack developer on multiple client projects, focusing on building scalable web applications using modern technologies. Collaborated with cross-functional teams to deliver high-quality solutions.",
-      "keyAchievements": "Successfully delivered 5+ client projects with 100% satisfaction rate\nReduced application load time by 40% through optimization techniques",
-      "startYear": "2023-10-01",
-      "endYear": "2024-03-01"
+      "description": "Leading the development of high-performance web applications, managing both front-end and back-end architectures. Collaborating with design and product teams to implement robust features and improve system efficiency.",
+      "keyAchievements": "Optimized database queries, resulting in a 30% improvement in API response times.\nImplemented automated CI/CD pipelines, reducing deployment errors by 50%.\nMentored junior developers and conducted code reviews to ensure high-quality standards.",
+      "startYear": "2024-06-01",
+      "endYear": "Present"
     },
     {
-      "company": "Techbug",
+      "company": "SoftWave Systems",
       "position": "Frontend Developer Intern",
-      "description": "Contributed to the development of user interfaces for various web applications. Worked closely with senior developers to implement responsive designs and improve user experience.",
-      "keyAchievements": "Developed responsive web interfaces using React and Tailwind CSS\nCollaborated with the design team to implement pixel-perfect UI components",
-      "startYear": "2023-06-01",
-      "endYear": "2023-09-01"
+      "description": "Developed and maintained user-facing features using React and Tailwind CSS. Participated in daily stand-ups and contributed to the modernization of legacy codebases.",
+      "keyAchievements": "Built 10+ reusable UI components, speeding up feature development by 20%.\nWorked on improving website accessibility, reaching WCAG 2.1 compliance.",
+      "startYear": "2023-12-01",
+      "endYear": "2024-05-01"
     }
   ],
   projects: [
-   
     {
-      "name": "AI Resume Maker",
-      "description": "Developed an intelligent resume builder using Next.js with AI-powered content suggestions, multiple templates, and real-time preview functionality. Integrated with Google's Gemini API for smart content optimization.",
-      "keyAchievements": "Implemented drag-and-drop functionality for section reordering\nIntegrated AI-powered content suggestions using Gemini API",
-      "startYear": "2024-02-20",
-      "endYear": "2024-03-15",
-      "link": "https://github.com/HOTHEAD01TH/free-resume-maker"
+      "name": "E-Commerce Platform",
+      "description": "Developed a full-featured e-commerce platform with search, filtering, and secure payment integration. Built using the MERN stack with Redux for state management.",
+      "keyAchievements": "Implemented secure JWT-based authentication and authorization.\nIntegrated Stripe API for seamless payment processing.",
+      "startYear": "2023-08-01",
+      "endYear": "2023-11-01",
+      "link": "https://github.com/amankumar/e-commerce"
     },
     {
-      "name": "Paytm",
-      "description": "Created a monorepo-based banking application using Express and AWS services. Implemented microservices architecture with features like transaction management, account services, and real-time notifications.",
-      "keyAchievements": "Designed and implemented microservices architecture using Express\nImplemented real-time transaction notifications using AWS SNS",
-      "startYear": "2024-03-20",
-      "endYear": "2024-04-15",
-      "link": "https://github.com/HOTHEAD01TH/paytm-advanced"
+      "name": "Social Connect App",
+      "description": "A real-time social media application featuring live chat, post sharing, and user interactions. Utilized Socket.io for real-time communication.",
+      "keyAchievements": "Reduced server load by 25% through efficient socket management.\nDesigned a responsive UI that works across all device types.",
+      "startYear": "2024-01-01",
+      "endYear": "2024-03-01",
+      "link": "https://github.com/amankumar/social-connect"
     }
   ],
   skills: [
     {
       title: "Technical Skills",
       skills: [
-        "React", "Next.js", "TypeScript", "Tailwind CSS", "MongoDB", "PostgreSQL", 
-        "Express", "Python", "Java", "Docker", "AWS", "Kubernetes", "Jenkins",
-        "Firebase", "Redis", "Node.js", "Git", "REST API"
+        "React", "Next.js", "JavaScript", "TypeScript", "Node.js", "Express",
+        "MongoDB", "PostgreSQL", "Tailwind CSS", "Docker", "AWS", "Git",
+        "REST API", "GraphQL", "Redux", "Firebase"
       ]
     },
     {
       title: "Soft Skills",
       skills: [
-        "Collaboration", "Problem-solving", "Communication", "Time management", "Result-oriented"
+        "Problem Solving", "Collaboration", "Communication", "Adaptability", "Time Management"
       ]
     },
     {
       title: "Additional Skills",
       skills: [
-        "CI/CD", "Microservices", "System Design", "Cloud Architecture"
-      ] 
+        "UI/UX Design", "Agile Methodologies", "Unit Testing", "System Architecture"
+      ]
     }
   ],
   languages: [
     "English",
     "Hindi",
-    "Urdu",
-    "Kashmiri",
   ],
   certifications: [
     {
-      name: "Java and Object-Oriented Programming",
-      issuer: "University of Pennsylvania"
+      name: "Full Stack Web Development",
+      issuer: "Udemy"
     },
     {
-      name: "Introduction to Cloud Computing",
-      issuer: "IBM"
+      name: "AWS Certified Cloud Practitioner",
+      issuer: "Amazon Web Services"
     },
     {
-      name: "Full Stack Development",
-      issuer: "john hopkins university"
-    },
-    {
-      name: "AI Primer Course",
-      issuer: "emly labs"
+      name: "Professional React Developer",
+      issuer: "Meta"
     }
   ],
 };
