@@ -7,7 +7,7 @@ import Link from "next/link";
 function Hero() {
   const [titleNumber, setTitleNumber] = useState(0);
   const titles = useMemo(
-    () => ["amazing", "new", "wonderful", "beautiful", "smart"],
+    () => ["professional", "optimized", "impactful", "ATS-friendly", "customizable"],
     []
   );
 
@@ -45,13 +45,13 @@ function Hero() {
                     animate={
                       titleNumber === index
                         ? {
-                            y: 0,
-                            opacity: 1,
-                          }
+                          y: 0,
+                          opacity: 1,
+                        }
                         : {
-                            y: titleNumber > index ? -150 : 150,
-                            opacity: 0,
-                          }
+                          y: titleNumber > index ? -150 : 150,
+                          opacity: 0,
+                        }
                     }
                   >
                     {title}
@@ -71,9 +71,9 @@ function Hero() {
           </Link>
         </div>
       </div>
-      <a 
-        href="https://github.com/Amankumar-007" 
-        target="_blank" 
+      <a
+        href="https://github.com/Amankumar-007"
+        target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 bg-background p-3 rounded-full shadow-lg hover:bg-accent transition-colors duration-200 z-50"
         aria-label="View on GitHub"
