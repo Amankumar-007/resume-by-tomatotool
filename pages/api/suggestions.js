@@ -1,4 +1,4 @@
-import { getSuggestions } from '../../utils/gemini';
+import { getSuggestions } from '../../utils/openrouter';
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') {

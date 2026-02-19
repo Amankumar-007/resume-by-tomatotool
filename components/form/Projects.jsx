@@ -12,6 +12,12 @@ const Projects = () => {
     setResumeData({ ...resumeData, projects: newProjects });
   };
 
+  const handleSuggestionSelect = (suggestionText, fieldName, index) => {
+    const newProjects = [...resumeData.projects];
+    newProjects[index][fieldName] = suggestionText;
+    setResumeData({ ...resumeData, projects: newProjects });
+  };
+
   const addProjects = () => {
     setResumeData({
       ...resumeData,
@@ -62,6 +68,7 @@ const Projects = () => {
             <AISuggestionButton 
               section="project description" 
               content={project.description} 
+              onSuggestionSelect={(text) => handleSuggestionSelect(text, 'description', index)}
             />
           </div>
           <textarea
@@ -78,6 +85,7 @@ const Projects = () => {
             <AISuggestionButton 
               section="project achievements" 
               content={project.keyAchievements} 
+              onSuggestionSelect={(text) => handleSuggestionSelect(text, 'keyAchievements', index)}
             />
           </div>
           <textarea

@@ -15,6 +15,12 @@ const WorkExperience = () => {
     setResumeData({ ...resumeData, workExperience: newworkExperience });
   };
 
+  const handleSuggestionSelect = (suggestionText, fieldName, index) => {
+    const newworkExperience = [...resumeData.workExperience];
+    newworkExperience[index][fieldName] = suggestionText;
+    setResumeData({ ...resumeData, workExperience: newworkExperience });
+  };
+
   const addWorkExperience = () => {
     setResumeData({
       ...resumeData,
@@ -65,6 +71,7 @@ const WorkExperience = () => {
             <AISuggestionButton 
               section="work experience description" 
               content={workExperience.description} 
+              onSuggestionSelect={(text) => handleSuggestionSelect(text, 'description', index)}
             />
           </div>
           <textarea
@@ -81,6 +88,7 @@ const WorkExperience = () => {
             <AISuggestionButton 
               section="work achievements" 
               content={workExperience.keyAchievements} 
+              onSuggestionSelect={(text) => handleSuggestionSelect(text, 'keyAchievements', index)}
             />
           </div>
           <textarea

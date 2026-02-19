@@ -92,8 +92,16 @@ const DefaultResumeData = {
   ],
   certifications: [
     {
-      name: "Full Stack Web Development",
-      issuer: "Udemy"
+      name: "Java and Object-Oriented Programming",
+      issuer: "University of Pennsylvania"
+    },
+    {
+      name: "Introduction to Cloud Computing",
+      issuer: "IBM"
+    },
+    {
+      name: "Full Stack Development",
+      issuer: "john hopkins university"
     },
     {
       name: "AWS Certified Cloud Practitioner",

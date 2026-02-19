@@ -5,6 +5,17 @@ import AISuggestionButton from '../ai/AISuggestionButton';
 const Summary = () => {
   const { resumeData, handleChange } = useContext(ResumeContext);
 
+  const handleSuggestionSelect = (suggestionText) => {
+    // Create a synthetic event to match the expected format
+    const syntheticEvent = {
+      target: {
+        name: 'summary',
+        value: suggestionText
+      }
+    };
+    handleChange(syntheticEvent);
+  };
+
   return (
     <div className="flex-col-gap-2">
       <div className="flex justify-between items-center">
@@ -12,6 +23,7 @@ const Summary = () => {
         <AISuggestionButton 
           section="summary" 
           content={resumeData.summary} 
+          onSuggestionSelect={handleSuggestionSelect}
         />
       </div>
       <div className="grid-4">

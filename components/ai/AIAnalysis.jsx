@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { analyzeResume } from '../../utils/gemini';
+import { analyzeResume } from '../../utils/openrouter';
 import { FaRobot, FaSpinner } from 'react-icons/fa';
 
 const AIAnalysis = ({ resumeData }) => {
