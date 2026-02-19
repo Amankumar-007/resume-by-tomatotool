@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 @layer base {
-    
+
     body {
         @apply font-[sans-serif];
     }
@@ -21,21 +21,23 @@
     }
 
     ::-webkit-scrollbar-thumb:hover {
-        @apply bg-zinc-600; 
+        @apply bg-zinc-600;
     }
 
-    textarea, input:focus {
+    textarea,
+    input:focus {
         @apply focus:outline-none;
     }
 
-    .ul-padding{
+    .ul-padding {
         padding-inline-start: 0.9rem;
     }
 
-    .ul-padding-none{
+    .ul-padding-none {
         padding-inline-start: 0;
     }
-  :root {
+
+    :root {
         --background: 0 0% 100%;
         --foreground: 0 0% 3.9%;
         --card: 0 0% 100%;
@@ -62,7 +64,8 @@
         --chart-5: 27 87% 67%;
         --radius: 0.5rem;
     }
-  .dark {
+
+    .dark {
         --background: 0 0% 3.9%;
         --foreground: 0 0% 98%;
         --card: 0 0% 3.9%;
@@ -90,81 +93,83 @@
     }
 }
 
-@layer components{
-    .pi{
+@layer components {
+    .pi {
         @apply p-2 mb-2 text-white bg-zinc-800/70 backdrop-blur-sm rounded text-[0.9rem] border border-white/10;
     }
 
-    .profileInput{
+    .profileInput {
         @apply pi file:border-0 file:bg-zinc-800 file:text-white file:rounded-sm;
     }
 
-    .flex-col-gap-2{
+    .flex-col-gap-2 {
         @apply flex flex-col gap-2;
     }
 
-    .flex-wrap-gap-2{
+    .flex-wrap-gap-2 {
         @apply flex flex-wrap gap-2;
     }
 
-    .other-input{
+    .other-input {
         @apply p-2 mb-2 text-white bg-zinc-800/70 backdrop-blur-sm rounded focus:placeholder-transparent border border-white/10;
     }
 
-    .input-title{
+    .input-title {
         @apply text-[1rem] text-white font-semibold;
     }
 
-    .f-col{
+    .f-col {
         @apply flex flex-col;
     }
 
-    .grid-4{
-        @apply grid grid-cols-[repeat(auto-fit,minmax(150px,1fr))] gap-4;
+    .grid-4 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 1rem;
     }
 
-    .editable{
+    .editable {
         @apply hover:bg-gray-100 hover:cursor-text outline-none;
     }
 
 }
 
-.name{
+.name {
     font-size: 20px;
     font-weight: 700;
 }
 
-.profession{
+.profession {
     font-size: 16px;
     font-weight: 500;
 }
 
-.contact{
+.contact {
     font-size: 14px;
     font-weight: 400;
 }
 
-.social-media{
+.social-media {
     font-size: 12px;
     font-weight: 400;
 }
 
-.section-title{
+.section-title {
     font-size: 16px;
     font-weight: 700;
 }
 
-.content{
+.content {
     font-size: 14px;
     font-weight: 400;
 }
 
-.sub-content{
+.sub-content {
     font-size: 12px;
     font-weight: 400;
 }
 
-.i-bold{
+.i-bold {
     font-weight: 700 !important;
 }
 
@@ -182,18 +187,36 @@
         margin: 10mm;
     }
 
+    html,
+    body {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
     .preview {
-        overflow-y: visible !important;
+        overflow: visible !important;
+        padding: 0 !important;
+        /* zoom shrinks layout space, so browser sees the scaled size for pagination */
+        zoom: var(--print-zoom, 1) !important;
+    }
+
+    /* Prevent individual small elements from causing unnecessary page breaks */
+    .section-title,
+    .content,
+    .sub-content,
+    .name,
+    .profession {
+        page-break-inside: avoid;
     }
 
     .preview::after {
         content: "Made using : free-next-resume-maker.vercel.app ";
         position: fixed;
-        bottom: 0;
-        right: 0;
+        bottom: 2mm;
+        right: 2mm;
         opacity: 0.2;
-        font-size: small;
-        text-align: center;
+        font-size: 8px;
+        text-align: right;
         z-index: -1;
     }
 }
@@ -201,10 +224,11 @@
 
 
 @layer base {
-  * {
-    @apply border-border;
+    * {
+        @apply border-border;
     }
-  body {
-    @apply bg-background text-foreground;
+
+    body {
+        @apply bg-background text-foreground;
     }
 }
